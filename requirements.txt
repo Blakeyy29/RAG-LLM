@@ -1,0 +1,24 @@
+# Core Framework & UI
+streamlit
+langchain
+langchain-core
+langchain-community
+
+# Vector Database & Retrieval
+langchain-chroma
+langchain-classic
+jq
+
+# Ollama Integrations
+langchain-ollama
+
+# Data Handling
+pydantic
+
+
+
+#how to run:
+# 1. Install dependencies : pip install -r requirements.txt
+# 2. Run the ingestion script to create the vector database: python ingest.py   
+# 3. Start the Streamlit app: streamlit run app.py
+
