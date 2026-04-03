@@ -21,4 +21,7 @@ pydantic
 # 1. Install dependencies : pip install -r requirements.txt
 # 2. Run the ingestion script to create the vector database: python ingest.py   
 # 3. Start the Streamlit app: streamlit run app.py
-
+# note: when you run the ingestion script, it will create a Chroma vector database in the 'db' directory. Make sure to run this step before starting the Streamlit app, as the app relies on this database for retrieval.
+# If you want to reset the vector database, simply delete the 'db' directory and run the ingestion script again.
+# The Streamlit app will allow you to interact with the vector database and test the retrieval capabilities. You can ask questions or input queries, and the app will use the Chroma vector database to find relevant information based on the ingested data.
+# Make sure to have Ollama installed and running on your machine, as the app relies on Ollama for language model interactions. You can customize the app further by modifying the code in app.py to suit your specific use case or data.
